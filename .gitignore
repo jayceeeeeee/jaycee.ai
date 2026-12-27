@@ -1,0 +1,41 @@
+# Maven and Java build output
+/target/
+/bin/
+/out/
+*.class
+/.m2/
+
+# Jaycee writes input traces here
+/logs/
+*.log
+hs_err_pid*
+replay_pid*
+*.hprof
+
+# Preserve the original Eclipse project, classpath and m2e/JDT settings
+/.metadata/
+/.recommenders/
+/.idea/
+/.vscode/
+*.iml
+
+# Local overrides and private credentials
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+application-local.yaml
+*.jks
+*.p12
+*.pfx
+*.key
+*.pem
+
+# Temporary and desktop files
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini

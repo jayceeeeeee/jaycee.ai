@@ -1,0 +1,22 @@
+{
+	"query": {
+		"range": {
+			"ensemble_left.id": {
+				"gte": {{start_id}},
+				"lte": {{end_id}}
+			}
+		}
+	},
+	"sort":[
+		{
+			"ensemble_left.id":{
+				"order": "asc"
+			}
+		},
+		{
+			"ensemble_middle.id": {
+				"order": "asc"
+			}
+		}
+	]
+}

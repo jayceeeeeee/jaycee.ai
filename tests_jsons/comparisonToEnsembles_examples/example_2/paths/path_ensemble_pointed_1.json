@@ -1,0 +1,28 @@
+{
+	"id": 2,
+	"txt": "gh",
+	"ensemble_left.id": -1,
+	"ensemble_left.txt": "",
+	"ensemble_left.max_charge": -1,
+	"ensemble_left.aggregated_elements": null,
+	"ensemble_left.elements": null,
+	"ensemble_middle.id": 3,
+	"ensemble_middle.max_charge": 1,
+	"ensemble_middle.txt": "gh",
+	"ensemble_middle.charges": [
+		1
+	],
+	"ensemble_middle.elements": [
+		{
+			"txt": "gh",
+			"id": 5,
+			"position": 0,
+			"key_aggregated": "gh.1"
+		}
+	],
+	"ensemble_middle.aggregated_elements": {
+		"gh.1": [
+			1
+		]
+	}
+}

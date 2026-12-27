@@ -1,0 +1,13 @@
+{
+	"charges": [
+		{
+			"sign": 1,
+			"id": 1
+		}
+	],
+	"max_charge": 1,
+	"list_cause": 1,
+	"id": 1,
+	"list_consequence": 1,
+	"ratio": "( 1 / 1 )"
+}

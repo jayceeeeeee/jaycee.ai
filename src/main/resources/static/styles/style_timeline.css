@@ -1,0 +1,95 @@
+#container_timeline{
+	width: 100%;
+	height: 100%;
+	position: relative;
+	overflow: hidden;
+}
+#graph_timeline {
+	width: 100%;
+	height: 100%;
+	position: relative;
+	overflow: scroll;
+	margin-left: 8px;
+}
+.rectangle {
+	display: inline-block;
+	position: absolute;
+	text-align: center;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	/*
+	default:*/
+	font-size: 15px;
+	line-height: 15px;
+	
+	/*font-size: 22px;
+	line-height: 22px;*/
+	/**/
+	font-family: Arial, sans-serif;
+	font-weight: bold;
+	box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.6);
+	cursor: pointer;
+	/*animation: appearAnimationTimeline 0.7s;*/
+	opacity: 0.7;
+}
+#container_timeline table {
+	border-collapse: collapse;
+	/*
+	default:*/
+	font-size: 15px;
+	/*
+	font-size: 22px;*/
+}
+#container_timeline td {
+	text-align: center;
+	/*
+	default:*/
+	width: 9px;
+	height: 23px;
+	/*
+	width: 13px;
+	height: 34px;*/
+	/**/
+}
+#container_timeline tr.content_row {
+	background-color: #eee;
+}
+#container_timeline tr.content_row .content {
+	background-color: #ccc;
+	color: black;
+	transition: background-color 0.3s ease;
+	border-radius: 100%;
+}
+#container_timeline td.horizontal {
+	font-weight: none;
+	background-color: #ddd;
+	/*
+	default:*/
+	font-size: 9px;
+	width: 2px;
+	/*
+	font-size: 13px;
+	width: 3px;
+	/**/
+	color: grey;
+	transition: background-color 0.3s ease;
+}
+#container_timeline td.vertical {
+	/*
+	default:*/
+	width: 9px;
+	height: 5px;
+	/*
+	width: 13px;
+	height: 7px;*/
+}
+
+@keyframes appearAnimationTimeline {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0.7;
+  }
+}

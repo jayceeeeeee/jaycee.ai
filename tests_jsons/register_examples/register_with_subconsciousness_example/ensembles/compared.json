@@ -1,0 +1,76 @@
+{
+	"txt": "a b c",
+	"elements": [
+		{
+			"txt": "a",
+			"charges": [
+				{
+					"id": 1,
+					"sign": 1
+				}
+			],
+			"list_pointed": -1,
+			"id": -1,
+			"position": 0,
+			"list": -1,
+			"element_pointed": -1
+		},
+		{
+			"txt": " ",
+			"charges": [
+				{
+					"id": 2,
+					"sign": 1
+				}
+			],
+			"list_pointed": -1,
+			"id": -1,
+			"position": 1,
+			"list": -1,
+			"element_pointed": -1
+		},
+		{
+			"txt": "b",
+			"charges": [
+				{
+					"id": 3,
+					"sign": 1
+				}
+			],
+			"list_pointed": -1,
+			"id": 3,
+			"position": 0,
+			"list": 3,
+			"element_pointed": -1
+		},
+		{
+			"txt": " ",
+			"charges": [
+				{
+					"id": 4,
+					"sign": 1
+				}
+			],
+			"list_pointed": -1,
+			"id": 4,
+			"position": 3,
+			"list": 4,
+			"element_pointed": -1
+		},
+		{
+			"txt": "c",
+			"charges": [
+				{
+					"id": 5,
+					"sign": 1
+				}
+			],
+			"list_pointed": -1,
+			"id": 5,
+			"position": 4,
+			"list": 5,
+			"element_pointed": -1
+		}
+	], 
+	"id": -1
+}

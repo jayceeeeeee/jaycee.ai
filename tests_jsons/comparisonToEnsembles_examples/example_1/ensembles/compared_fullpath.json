@@ -1,0 +1,66 @@
+{
+	"txt": "xxxxxa h i j k f elmnop",
+	"size": 23,
+	"elements": [
+		{
+			"txt": "xxxx",
+			"charges": null,
+			"list_pointed": -1,
+			"id": 1,
+			"position": 0,
+			"list": 1,
+			"element_pointed": -1
+		},
+		{
+			"txt": "xa",
+			"charges": null,
+			"list_pointed": -1,
+			"id": 2,
+			"position": 4,
+			"list": 1,
+			"element_pointed": -1
+		},
+		{
+			"txt": " h i j k",
+			"charges": null,
+			"list_pointed": -1,
+			"id": 3,
+			"position": 6,
+			"list": 1,
+			"element_pointed": -1
+		},
+		{
+			"txt": " ",
+			"charges": null,
+			"list_pointed": -1,
+			"id": 3,
+			"position": 14,
+			"list": 1,
+			"element_pointed": -1
+		},
+		{
+			"txt": "f",
+			"charges": null,
+			"list_pointed": -1,
+			"id": 3,
+			"position": 15,
+			"list": 1,
+			"element_pointed": 3
+		},
+		{
+			"txt": " elmnop",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 1
+				}
+			],
+			"list_pointed": -1,
+			"id": 3,
+			"position": 16,
+			"list": 1,
+			"element_pointed": -1
+		}
+	], 
+	"id": 1
+}

@@ -1,0 +1,15 @@
+{
+	"query": {
+		"terms": {
+			"id": {{ids_cls}}
+		}
+	},
+	"script": {
+		"lang": "painless", 
+		"source": "{{script}}", 
+		"params": {
+			"ids": {{ids_cls}},
+			"charges": {{charges}}
+		}
+	}
+}

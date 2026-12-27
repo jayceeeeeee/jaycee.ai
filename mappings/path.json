@@ -1,0 +1,19 @@
+{
+	"settings": {
+		"number_of_shards": 3, 
+		"number_of_replicas": 2
+	}, 
+	"mappings": {
+		"properties": {
+			"ensemble_left.aggregated_elements": {
+				"type": "flattened"
+			},
+			"ensemble_middle.aggregated_elements": {
+				"type": "flattened"
+			},
+			"id": {
+				"type": "long"
+			}
+		}
+	}
+}

@@ -1,0 +1,27 @@
+#cls-container {
+	position: relative;
+	width: 100%;
+	height: 100%;
+	overflow: scroll;
+}
+
+.cls_line {
+	position: absolute;
+	height: 1px;
+	background: #aaa;
+	top: 10px;
+	border-radius: 3px;
+}
+
+#cls-container line {
+	position: absolute;
+}
+
+.circle_cl {
+	border-radius: 50%;
+	width: 12px;
+	height: 12px;
+	background: white;
+	position: absolute;
+	cursor: pointer;
+}

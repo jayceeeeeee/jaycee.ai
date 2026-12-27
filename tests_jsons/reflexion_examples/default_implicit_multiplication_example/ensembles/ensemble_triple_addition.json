@@ -1,0 +1,161 @@
+{
+	"txt": "3*4=4+4+4=12",
+	"size": 12,
+	"elements": [
+		{
+			"txt": "3",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 34
+				}
+			],
+			"family_pointed": -1,
+			"id": 34,
+			"position": 0,
+			"family": 18,
+			"element_pointed": -1
+		},
+		{
+			"txt": "*",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 35
+				}
+			],
+			"family_pointed": -1,
+			"id": 35,
+			"position": 1,
+			"family": 19,
+			"element_pointed": -1
+		},
+		{
+			"txt": "4",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 36
+				}
+			],
+			"family_pointed": -1,
+			"id": 36,
+			"position": 2,
+			"family": 20,
+			"element_pointed": -1
+		},
+		{
+			"txt": "=",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 37
+				}
+			],
+			"family_pointed": -1,
+			"id": 37,
+			"position": 3,
+			"family": 21,
+			"element_pointed": -1
+		},
+		{
+			"txt": "4",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 38
+				}
+			],
+			"family_pointed": -1,
+			"id": 38,
+			"position": 4,
+			"family": 22,
+			"element_pointed": -1
+		},
+		{
+			"txt": "+",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 39
+				}
+			],
+			"family_pointed": -1,
+			"id": 39,
+			"position": 5,
+			"family": 23,
+			"element_pointed": -1
+		},
+		{
+			"txt": "4",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 39
+				}
+			],
+			"family_pointed": -1,
+			"id": 39,
+			"position": 6,
+			"family": 24,
+			"element_pointed": -1
+		},
+		{
+			"txt": "+",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 40
+				}
+			],
+			"family_pointed": -1,
+			"id": 40,
+			"position": 7,
+			"family": 25,
+			"element_pointed": -1
+		},
+		{
+			"txt": "4",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 41
+				}
+			],
+			"family_pointed": -1,
+			"id": 41,
+			"position": 8,
+			"family": 26,
+			"element_pointed": -1
+		},
+		{
+			"txt": "=",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 42
+				}
+			],
+			"family_pointed": -1,
+			"id": 42,
+			"position": 9,
+			"family": 27,
+			"element_pointed": -1
+		},
+		{
+			"txt": "12",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 43
+				}
+			],
+			"family_pointed": -1,
+			"id": 43,
+			"position": 10,
+			"family": 28,
+			"element_pointed": -1
+		}
+	],
+	"id": 4
+}

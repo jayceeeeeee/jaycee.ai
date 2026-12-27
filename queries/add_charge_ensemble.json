@@ -1,0 +1,24 @@
+{
+	"query": {
+		"bool": {
+			"must_not": {
+				"terms": {
+					"id": {{ids_ensembles_escape}}
+				}
+			},
+			"must": {
+				"terms": {
+					"elements.id": {{ids_elements}}
+				}
+			}
+		}
+	},
+	"script": {
+		"lang": "painless", 
+		"source": "{{script}}", 
+		"params": {
+			"ids": {{ids_elements}},
+			"charges": {{charges}}
+		}
+	}
+}

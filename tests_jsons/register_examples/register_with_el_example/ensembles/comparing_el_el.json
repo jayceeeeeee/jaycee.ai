@@ -1,0 +1,20 @@
+{
+	"txt": "m",
+	"elements": [
+		{
+			"txt": "m",
+			"charges": [
+				{
+					"id": 9,
+					"sign": 1
+				}
+			],
+			"list_pointed": -1,
+			"id": 9,
+			"position": 0,
+			"list": 9,
+			"element_pointed": -1
+		}
+	], 
+	"id": 4
+}

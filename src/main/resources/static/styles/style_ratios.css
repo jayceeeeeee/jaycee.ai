@@ -1,0 +1,17 @@
+#ratios-container {
+	width: 100%;
+	text-align: left;
+	height: 100%;
+}
+
+.ratio {
+	width: 100%;
+	border-bottom: 1px solid #424242;
+	padding: 10px 0;
+	color: #aaa;
+}
+
+.ratio:first-child {
+	font-weight: bold;
+	color: white;
+}

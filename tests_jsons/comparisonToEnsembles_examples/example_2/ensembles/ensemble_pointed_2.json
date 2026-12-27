@@ -1,0 +1,21 @@
+{
+	"txt": "xx",
+	"size": 2,
+	"elements": [
+		{
+			"txt": "xx",
+			"charges": [
+				{
+					"id": 1,
+					"sign": 1
+				}
+			],
+			"list_pointed": -1,
+			"id": 6,
+			"position": 0,
+			"list": 6,
+			"element_pointed": -1
+		}
+	], 
+	"id": 4
+}

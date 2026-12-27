@@ -1,0 +1,51 @@
+{
+	"txt": "a b cd",
+	"elements": [
+		{
+			"txt": "a",
+			"charges": null,
+			"list_pointed": -1,
+			"id": -1,
+			"position": 1,
+			"list": -1,
+			"element_pointed": -1
+		},
+		{
+			"txt": " ",
+			"charges": null,
+			"list_pointed": -1,
+			"id": -1,
+			"position": 1,
+			"list": -1,
+			"element_pointed": -1
+		},
+		{
+			"txt": "b",
+			"charges": null,
+			"list_pointed": -1,
+			"id": -1,
+			"position": 2,
+			"list": -1,
+			"element_pointed": -1
+		},
+		{
+			"txt": " ",
+			"charges": null,
+			"list_pointed": -1,
+			"id": -1,
+			"position": 3,
+			"list": -1,
+			"element_pointed": -1
+		},
+		{
+			"txt": "cd",
+			"charges": null,
+			"list_pointed": -1,
+			"id": -1,
+			"position": 4,
+			"list": -1,
+			"element_pointed": -1
+		}
+	], 
+	"id": -1
+}

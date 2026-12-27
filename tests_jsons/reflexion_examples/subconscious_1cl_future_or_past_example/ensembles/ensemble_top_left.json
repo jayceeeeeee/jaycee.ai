@@ -1,0 +1,35 @@
+{
+	"txt": "number:4",
+	"size": 2,
+	"elements": [
+		{
+			"txt": "number:",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 15
+				}
+			],
+			"family_pointed": -1,
+			"id": 15,
+			"position": 0,
+			"family": 11,
+			"element_pointed": -1
+		},
+		{
+			"txt": "4",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 16
+				}
+			],
+			"family_pointed": -1,
+			"id": 16,
+			"position": 7,
+			"family": 12,
+			"element_pointed": -1
+		}
+	],
+	"id": 3
+}

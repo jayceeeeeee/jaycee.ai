@@ -1,0 +1,42 @@
+{
+	"txt": "c4",
+	"elements": [
+		{
+			"txt": "c",
+			"charges": [
+				{
+					"id": 18,
+					"sign": 1
+				},
+				{
+					"id": 19,
+					"sign": 1
+				}
+			],
+			"list_pointed": -1,
+			"id": 8,
+			"position": 0,
+			"list": -1,
+			"element_pointed": -1
+		},
+		{
+			"txt": "4",
+			"charges": [
+				{
+					"id": 20,
+					"sign": 1
+				},
+				{
+					"id": 21,
+					"sign": 1
+				}
+			],
+			"list_pointed": -1,
+			"id": 9,
+			"position": 1,
+			"list": -1,
+			"element_pointed": -1
+		}
+	], 
+	"id": -1
+}

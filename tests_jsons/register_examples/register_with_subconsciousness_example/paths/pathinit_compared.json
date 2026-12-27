@@ -1,0 +1,44 @@
+{
+	"id": 1,
+	"ensemble_left.id": 3,
+	"ensemble_middle.id": 1,
+	"txt": "ya b c",
+	"ensemble_left.txt": "y",
+	"ensemble_middle.txt": "a b c",
+	"ensemble_middle.elements": [
+		{
+			"id": 1, 
+			"txt": "a",
+			"key_aggregated": "a.1"
+		},
+		{
+			"id": 2, 
+			"txt": " ",
+			"key_aggregated": " .1"
+		},
+		{
+			"id": 3, 
+			"txt": "b",
+			"key_aggregated": "b.1"
+		},
+		{
+			"id": 4, 
+			"txt": " ",
+			"key_aggregated": " .2"
+		},
+		{
+			"id": 5, 
+			"txt": "c",
+			"key_aggregated": "c.1"
+		}
+	],
+	"ensemble_middle.aggregated_elements": {
+		"a.1": [1],
+		" .1": [2],
+		"b.1": [3],
+		" .2": [4],
+		"c.1": [5]
+	},
+	"ensemble_middle.charges": [1, 2, 3, 4, 5],
+	"ensemble_middle.max_charge": 5
+}

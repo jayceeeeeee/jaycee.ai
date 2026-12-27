@@ -1,0 +1,42 @@
+#ensemble-container {
+	position: relative;
+	width: 100%;
+	height: 100%;
+	overflow-x: scroll;
+	overflow-y: hidden;
+}
+
+.block_ensemble {
+	color: black;
+	font-size: 15px;
+	font-family: Arial, sans-serif;
+	font-weight: bold;
+	line-height: 15px;
+	white-space: pre;
+	position: absolute;
+	padding: 3px 5px;
+	border-radius: 5px;
+}
+
+.block_ensemble_horizontal {
+	background: #ccc;
+	opacity: 0.7;
+	top:50%;
+	transform: translate(0, -50%);
+	box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.6);
+}
+
+.block_ensemble_vertical {
+	background: rgba(80, 80, 80, 0.6);
+	overflow: hidden;
+	opacity: 0.4;
+	color: #aaa;
+}
+
+.id_ensemble {
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	color: #aaa;
+	font-size: 15px;
+}

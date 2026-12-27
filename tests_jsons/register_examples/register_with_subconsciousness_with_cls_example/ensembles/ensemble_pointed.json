@@ -1,0 +1,62 @@
+{
+	"txt": "abc ",
+	"elements": [
+		{
+			"txt": "a",
+			"charges": [
+				{
+					"id": 30,
+					"sign": 1
+				}
+			],
+			"list_pointed": -1,
+			"id": 30,
+			"position": 0,
+			"list": 30,
+			"element_pointed": -1
+		},
+		{
+			"txt": "b",
+			"charges": [
+				{
+					"id": 31,
+					"sign": 1
+				}
+			],
+			"list_pointed": -1,
+			"id": 31,
+			"position": 1,
+			"list": 31,
+			"element_pointed": 31
+		},
+		{
+			"txt": "c",
+			"charges": [
+				{
+					"id": 32,
+					"sign": 1
+				}
+			],
+			"list_pointed": -1,
+			"id": 32,
+			"position": 2,
+			"list": 32,
+			"element_pointed": -1
+		},
+		{
+			"txt": " ",
+			"charges": [
+				{
+					"id": 33,
+					"sign": 1
+				}
+			],
+			"list_pointed": -1,
+			"id": 33,
+			"position": 3,
+			"list": 33,
+			"element_pointed": -1
+		}
+	], 
+	"id": 10
+}

@@ -1,0 +1,329 @@
+{
+	"txt": "1,2,3,4,5,6,7,8,9,10,11,12",
+	"size": 26,
+	"elements": [
+		{
+			"txt": "1",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 11
+				}
+			],
+			"family_pointed": -1,
+			"id": 11,
+			"position": 0,
+			"family": 6,
+			"element_pointed": -1
+		},
+		{
+			"txt": ",",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 12
+				}
+			],
+			"family_pointed": -1,
+			"id": 12,
+			"position": 1,
+			"family": 7,
+			"element_pointed": -1
+		},
+		{
+			"txt": "2",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 13
+				}
+			],
+			"family_pointed": -1,
+			"id": 13,
+			"position": 3,
+			"family": 6,
+			"element_pointed": -1
+		},
+		{
+			"txt": ",",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 14
+				}
+			],
+			"family_pointed": -1,
+			"id": 14,
+			"position": 4,
+			"family": 8,
+			"element_pointed": -1
+		},
+		{
+			"txt": "3",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 15
+				}
+			],
+			"family_pointed": -1,
+			"id": 15,
+			"position": 5,
+			"family": 6,
+			"element_pointed": -1
+		},
+		{
+			"txt": ",",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 16
+				}
+			],
+			"family_pointed": -1,
+			"id": 16,
+			"position": 6,
+			"family": 9,
+			"element_pointed": -1
+		},
+		{
+			"txt": "4",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 17
+				}
+			],
+			"family_pointed": -1,
+			"id": 17,
+			"position": 7,
+			"family": 6,
+			"element_pointed": -1
+		},
+		{
+			"txt": ",",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 18
+				}
+			],
+			"family_pointed": -1,
+			"id": 18,
+			"position": 8,
+			"family": 10,
+			"element_pointed": -1
+		},
+		{
+			"txt": "5",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 19
+				}
+			],
+			"family_pointed": -1,
+			"id": 19,
+			"position": 9,
+			"family": 6,
+			"element_pointed": -1
+		},
+		{
+			"txt": ",",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 20
+				}
+			],
+			"family_pointed": -1,
+			"id": 20,
+			"position": 10,
+			"family": 11,
+			"element_pointed": -1
+		},
+		{
+			"txt": "6",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 21
+				}
+			],
+			"family_pointed": -1,
+			"id": 21,
+			"position": 11,
+			"family": 6,
+			"element_pointed": -1
+		},
+		{
+			"txt": ",",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 22
+				}
+			],
+			"family_pointed": -1,
+			"id": 22,
+			"position": 12,
+			"family": 12,
+			"element_pointed": -1
+		},
+		{
+			"txt": "7",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 23
+				}
+			],
+			"family_pointed": -1,
+			"id": 23,
+			"position": 13,
+			"family": 6,
+			"element_pointed": -1
+		},
+		{
+			"txt": ",",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 24
+				}
+			],
+			"family_pointed": -1,
+			"id": 24,
+			"position": 14,
+			"family": 13,
+			"element_pointed": -1
+		},
+		{
+			"txt": "8",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 25
+				}
+			],
+			"family_pointed": -1,
+			"id": 25,
+			"position": 15,
+			"family": 6,
+			"element_pointed": -1
+		},
+		{
+			"txt": ",",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 26
+				}
+			],
+			"family_pointed": -1,
+			"id": 26,
+			"position": 16,
+			"family": 14,
+			"element_pointed": -1
+		},
+		{
+			"txt": "9",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 27
+				}
+			],
+			"family_pointed": -1,
+			"id": 27,
+			"position": 17,
+			"family": 6,
+			"element_pointed": -1
+		},
+		{
+			"txt": ",",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 28
+				}
+			],
+			"family_pointed": -1,
+			"id": 28,
+			"position": 18,
+			"family": 15,
+			"element_pointed": -1
+		},
+		{
+			"txt": "10",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 29
+				}
+			],
+			"family_pointed": -1,
+			"id": 29,
+			"position": 19,
+			"family": 6,
+			"element_pointed": -1
+		},
+		{
+			"txt": ",",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 30
+				}
+			],
+			"family_pointed": -1,
+			"id": 30,
+			"position": 21,
+			"family": 16,
+			"element_pointed": -1
+		},
+		{
+			"txt": "11",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 31
+				}
+			],
+			"family_pointed": -1,
+			"id": 31,
+			"position": 22,
+			"family": 6,
+			"element_pointed": -1
+		},
+		{
+			"txt": ",",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 32
+				}
+			],
+			"family_pointed": -1,
+			"id": 32,
+			"position": 24,
+			"family": 17,
+			"element_pointed": -1
+		},
+		{
+			"txt": "12",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 33
+				}
+			],
+			"family_pointed": -1,
+			"id": 33,
+			"position": 25,
+			"family": 6,
+			"element_pointed": -1
+		}
+	],
+	"id": 3
+}

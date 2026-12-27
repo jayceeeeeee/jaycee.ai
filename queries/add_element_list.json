@@ -1,0 +1,16 @@
+{
+	"query": {
+		"terms": {
+			"id": {{lists}}
+		}
+	},
+	"script": {
+		"lang": "painless", 
+		"source": "{{script}}", 
+		"params": {
+			"lists": {{lists}},
+			"ids_elements": {{ids_elements}},
+			"txts_elements": {{txts_elements}}
+		}
+	}
+}

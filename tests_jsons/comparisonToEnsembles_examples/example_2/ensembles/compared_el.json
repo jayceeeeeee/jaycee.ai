@@ -1,0 +1,25 @@
+{
+	"txt": "abcd",
+	"size": 4,
+	"elements": [
+		{
+			"txt": "ab",
+			"charges": null,
+			"list_pointed": -1,
+			"id": 1,
+			"position": 0,
+			"list": 1,
+			"element_pointed": -1
+		},
+		{
+			"txt": "cd",
+			"charges": null,
+			"list_pointed": -1,
+			"id": 2,
+			"position": 2,
+			"list": 2,
+			"element_pointed": -1
+		}
+	], 
+	"id": 1
+}

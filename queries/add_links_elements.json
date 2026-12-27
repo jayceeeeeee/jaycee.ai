@@ -1,0 +1,25 @@
+{
+	"query": {
+		"bool": {
+			"must_not": {
+				"terms": {
+					"id": {{ids_ensembles_escape}}
+				}
+			},
+			"must": {
+				"terms": {
+					"elements.id": {{ids_elements}}
+				}
+			}
+		}
+	},
+	"script": {
+		"lang": "painless", 
+		"source": "{{script}}", 
+		"params": {
+			"ids_elements": {{ids_elements}},
+			"elements_pointed": {{elements_pointed}},
+			"lists_pointed": {{lists_pointed}}
+		}
+	}
+}

@@ -1,0 +1,25 @@
+{
+	"txt": "cde",
+	"size": 3,
+	"elements": [
+		{
+			"txt": "c",
+			"charges": null,
+			"list_pointed": -1,
+			"id": 3,
+			"position": 0,
+			"list": 3,
+			"element_pointed": -1
+		},
+		{
+			"txt": "de",
+			"charges": null,
+			"list_pointed": -1,
+			"id": 4,
+			"position": 1,
+			"list": 4,
+			"element_pointed": -1
+		}
+	], 
+	"id": 2
+}

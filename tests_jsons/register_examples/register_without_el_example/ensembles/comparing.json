@@ -1,0 +1,51 @@
+{
+	"txt": "d e f",
+	"elements": [
+		{
+			"txt": "d",
+			"charges": null,
+			"list_pointed": -1,
+			"id": -1,
+			"position": 0,
+			"list": -1,
+			"element_pointed": -1
+		},
+		{
+			"txt": " ",
+			"charges": null,
+			"list_pointed": -1,
+			"id": -1,
+			"position": 1,
+			"list": 2,
+			"element_pointed": -1
+		},
+		{
+			"txt": "e",
+			"charges": null,
+			"list_pointed": -1,
+			"id": -1,
+			"position": 0,
+			"list": -1,
+			"element_pointed": -1
+		},
+		{
+			"txt": " ",
+			"charges": null,
+			"list_pointed": -1,
+			"id": -1,
+			"position": 3,
+			"list": -1,
+			"element_pointed": -1
+		},
+		{
+			"txt": "f",
+			"charges": null,
+			"list_pointed": -1,
+			"id": -1,
+			"position": 4,
+			"list": -1,
+			"element_pointed": -1
+		}
+	], 
+	"id": 1
+}

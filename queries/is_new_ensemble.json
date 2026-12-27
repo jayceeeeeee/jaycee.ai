@@ -1,0 +1,29 @@
+{
+	"query": {
+		"bool": {
+			"must": [
+				{
+					"term": {
+						"ensemble_left.id": {{id_el}}
+					}
+				}, 
+				{
+					"term": {
+						"ensemble_middle.txt.keyword": "{{txt_em}}"
+					}
+				}
+			], 
+			"filter": {
+				"script": {
+					"script": {
+						"source": "{{script}}",
+						"lang": "painless", 
+						"params": {
+							"aggregated_elements": {{aggregated_elements}}
+						}
+					}
+				}
+			}
+		}
+	}
+}

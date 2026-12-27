@@ -1,0 +1,31 @@
+{
+	"query": {
+		"bool": {
+			"must": {
+				"bool": {
+					"should": [
+						{
+							"terms": {
+								"ensemble_middle.elements.id": {{ids_elements}}
+							}
+						},
+						{
+							"terms": {
+								"ensemble_left.elements.id": {{ids_elements}}
+							}
+						}
+					]
+				}
+			}
+		}
+	},
+	"script": {
+		"lang": "painless", 
+		"source": "{{script}}", 
+		"params": {
+			"ids": {{ids_elements}}, 
+			"ids_charges": {{ids_charges}}, 
+			"ids_ensembles_escape": {{ids_ensembles_escape}}
+		}
+	}
+}

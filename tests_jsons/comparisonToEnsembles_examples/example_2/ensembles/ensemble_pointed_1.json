@@ -1,0 +1,21 @@
+{
+	"txt": "gh",
+	"size": 2,
+	"elements": [
+		{
+			"txt": "gh",
+			"charges": [
+				{
+					"id": 1,
+					
+				}
+			],
+			"list_pointed": -1,
+			"id": 5,
+			"position": 0,
+			"list": 6,
+			"element_pointed": -1
+		}
+	], 
+	"id": 3
+}

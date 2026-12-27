@@ -1,0 +1,46 @@
+{
+	"query": {
+		"function_score": {
+			"query": {
+				"bool": {
+					"must_not": {
+						"terms": {
+							"id": {{paths_escaped}}
+						}
+					},
+					"must": {
+						"regexp": {
+							"ensemble_middle.txt.keyword": ".*{{element_escaped}}.*"
+						}
+					}
+				}
+			}, 
+			"script_score": {
+				"script": {
+					"lang": "painless",
+					"source": "{{script}}", 
+					"params": {
+						"boost_words": {{boost_words}}, 
+						"origin": {{origin}}, 
+						"scale": {{scale}}, 
+						"decay": {{decay}}, 
+						"limitX": {{limitX}}, 
+						"limitY": {{limitY}}
+					}
+				}
+			}
+		}
+	}, 
+	"sort": [
+		{
+			"_score": {
+				"order": "desc"
+			}
+		},
+		{
+			"id": {
+				"order": "desc"
+			}
+		}
+	]
+}

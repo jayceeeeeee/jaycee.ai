@@ -1,0 +1,82 @@
+{
+	"txt": "3*4=12",
+	"size": 5,
+	"elements": [
+		{
+			"txt": "3",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 6
+				}
+			],
+			"family_pointed": -1,
+			"id": 6,
+			"position": 0,
+			"family": 1,
+			"element_pointed": -1, 
+			"ensemble_pointed": -1
+		},
+		{
+			"txt": "*",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 7
+				}
+			],
+			"family_pointed": -1,
+			"id": 7,
+			"position": 1,
+			"family": 2,
+			"element_pointed": -1, 
+			"ensemble_pointed": -1
+		},
+		{
+			"txt": "4",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 8
+				}
+			],
+			"family_pointed": 20,
+			"id": 8,
+			"position": 2,
+			"family": 3,
+			"element_pointed": 36, 
+			"ensemble_pointed": 4
+		},
+		{
+			"txt": "=",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 9
+				}
+			],
+			"family_pointed": -1,
+			"id": 9,
+			"position": 3,
+			"family": 4,
+			"element_pointed": -1, 
+			"ensemble_pointed": -1
+		},
+		{
+			"txt": "12",
+			"charges": [
+				{
+					"sign": 1,
+					"id": 10
+				}
+			],
+			"family_pointed": 28,
+			"id": 10,
+			"position": 4,
+			"family": 5,
+			"element_pointed": 43, 
+			"ensemble_pointed": 4
+		}
+	],
+	"id": 2
+}

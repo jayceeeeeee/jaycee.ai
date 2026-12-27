@@ -1,0 +1,20 @@
+{
+	"id": 3,
+	"ensemble_left.id": 4,
+	"ensemble_middle.id": 5,
+	"txt": "mn",
+	"ensemble_left.txt": "m",
+	"ensemble_middle.txt": "n",
+	"ensemble_middle.elements": [
+		{
+			"id": 8, 
+			"txt": "n",
+			"key_aggregated": "n.1"
+		}
+	],
+	"ensemble_middle.aggregated_elements": {
+		"n.1": [8]
+	},
+	"ensemble_middle.charges": [8],
+	"ensemble_middle.max_charge": 8
+}

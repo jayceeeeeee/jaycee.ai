@@ -1,0 +1,9 @@
+{
+	"aggs": {
+		"max_id": {
+			"max": {
+				"field": "{{field}}"
+			}
+		}
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"ratio_trace": null,
+	"charges": [
+		{
+			"sign": 1,
+			"id": 59
+		}
+	],
+	"max_charge": 0,
+	"family_cause": 22,
+	"id": 7,
+	"family_consequence": 26,
+	"ratio": "( -1 / 1 )"
+}

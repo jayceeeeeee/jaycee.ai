@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<link rel="icon" type="image/png" href="images/logo_trans_black.png">
+		<title>Jaycee - AGI</title>
+		<link rel="stylesheet" type="text/css" href="styles/style.css">
+		<link rel="stylesheet" type="text/css" href="styles/style_timeline.css">
+		<link rel="stylesheet" type="text/css" href="styles/style_ensemble.css">
+		<link rel="stylesheet" type="text/css" href="styles/style_cls.css">
+		<link rel="stylesheet" type="text/css" href="styles/style_ratios.css">
+		<link rel="stylesheet" type="text/css" href="styles/style_life.css">
+		<link rel="stylesheet" type="text/css" href="styles/style_input.css">
+		<link rel="stylesheet" type="text/css" href="styles/style_output.css">
+	</head>
+	<body>
+		<div class="container">
+			<div class="block" style="grid-column: span 2;">
+				<div id="container_timeline">
+					<div id="graph_timeline"></div>
+				</div>
+			</div>
+			<div class="block">
+				<img src="images/logo_trans_white.png" class="logo" alt="Logo">
+				<div class="textarea-container">
+					<textarea id="cool-textarea" placeholder=" "></textarea>
+					<label for="cool-textarea">Bring J.C. to life</label>
+					<button class="send-button" id="send-input-button">
+						<img src="images/send_icon.png" alt="Send">
+					</button>
+				</div>
+			</div>
+			<div class="block">
+				<div id="ensemble-container"></div>
+			</div>
+			<div class="block">
+				<div id="life-container">
+					<div id="life_curve" class="block-life"></div>
+					<div id="life-stats-container">
+						<div id="life-stats" class="block-life">
+							<div id="breath"></div>
+						</div>
+						<div id="content-life-stats">
+							13% <img src="images/alignment.png" alt="alignment"/> &emsp; 35% <img src="images/energy.png" alt="energy"/> &emsp; 100% <img src="images/sleep.png" alt="sleep"/> &emsp; 75%M <img src="images/sex.png" alt="sex"/>
+						</div>
+					</div>
+					<div id="life-bar-container">
+						<div class="life-bar" class="block-life">
+							Progress towards Death (5%)
+							<div class="life-progress"></div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="block" style="grid-row: span 2;">
+				<div id="output-container">
+					<div id="output-controllers">
+						<img src="images/reset.png" alt="reset" id="reset_data"/> &ensp;
+						<img src="images/validate.png" alt="validate" id="validate_data"/>
+					</div>
+					<div id="output-rows"></div>
+				</div>
+			</div>
+			<div class="block">
+				<div id="cls-container"></div>
+			</div>
+			<div class="block">
+				<div id="ratios-container"></div>
+			</div>
+		</div>
+		<!---->
+		<script src="scripts/script_timeline.js"></script>
+		<script src="scripts/script_ensemble.js"></script>
+		<script src="scripts/script_cls.js"></script>
+		<script src="scripts/script_ratios.js"></script>
+		<script src="scripts/script_life.js"></script>
+		<script src="scripts/script_input.js"></script>
+		<script src="scripts/script_output.js"></script>
+	</body>
+</html>
