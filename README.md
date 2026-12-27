@@ -2,7 +2,7 @@
 
 Original project name: Jaycee_01
 
-Jaycee is an artificial intelligence developed in 2023. Its browser interface lets you enter text, inspect the patterns Jaycee records, and feed a prediction back into the same process.
+Jaycee is an artificial intelligence developed in 2023.
 
 **Historical portfolio archive.** Cédric Jaubert developed Jaycee before adopting Git. The preserved source files have modification dates from April to October 2023. These dates give an approximate development period. The original implementation and [French launch notes](doc_readme_how_to_run.txt) are preserved, and no active development is planned.
 
