@@ -2,15 +2,25 @@
 
 Original project name: Jaycee_01
 
-Jaycee is an artificial intelligence developed in 2023.
+Jaycee is an experimental AI application developed in 2023. It processes text one character at a time and uses patterns stored in Elasticsearch to predict what comes next. The browser interface lets you inspect those patterns and feed a prediction back into the application.
 
 **Historical portfolio archive.** Cédric Jaubert developed Jaycee before adopting Git. The preserved source files have modification dates from April to October 2023. These dates give an approximate development period. The original implementation and [French launch notes](doc_readme_how_to_run.txt) are preserved, and no active development is planned.
 
 ## Project size
 
-The archive contains **305 files** after applying `.gitignore`, including source code, JSON queries and test data, images, configuration and documentation.
+The project contains **304 files**. Of these, **276 files** account for **20,637 lines of source code and JSON data**, including comments and blank lines.
 
-The **10,781 lines of code** include 9,141 lines of Jaycee code and 1,640 lines from `DiffMatchPatch.java`. This count covers Java, embedded Painless scripts, JavaScript, HTML and CSS. It excludes blank lines, comments and JSON files.
+| Content | Files | Lines |
+| --- | ---: | ---: |
+| Java, including embedded Painless scripts | 89 | 12,969 |
+| Browser interface (HTML, CSS and JavaScript) | 16 | 1,082 |
+| Elasticsearch mappings and query templates | 20 | 513 |
+| JSON test data | 151 | 6,073 |
+| **Source code and JSON data** | **276** | **20,637** |
+
+The remaining 28 files comprise 17 images and 11 configuration, documentation and license files. They count toward the file total only.
+
+Both totals exclude files ignored by Git, including build output and logs. They also exclude the bundled third-party file [DiffMatchPatch.java](src/main/java/comparison/DiffMatchPatch.java), which brings the repository total to 305 tracked files.
 
 ## Architecture
 
@@ -22,9 +32,10 @@ The browser uses HTML, CSS and JavaScript to communicate with a Spring Boot appl
 | [main/Main.java](src/main/java/main/Main.java) | Initialization, character processing and a separate console example |
 | `src/main/java/{comparison,consciousness,magnetization,reflexion,register}` | Sequence comparison, current state, pattern retrieval, prediction and recording |
 | [db](src/main/java/db/) | Data structures, Elasticsearch client and database operations |
-| [mappings](mappings/), [queries](queries/), [scriptspainless](src/main/java/tools/scriptspainless/) | Index definitions, query templates and embedded Elasticsearch Painless scripts |
+| [mappings](mappings/) and [queries](queries/) | JSON index definitions and query templates used by Elasticsearch |
+| [scriptspainless](src/main/java/tools/scriptspainless/) | Elasticsearch Painless scripts embedded in Java source files |
 | [static](src/main/resources/static/) | Browser interface and image assets |
-| [tests_jsons](tests_jsons/) | Example data for individual processing stages, including addition and multiplication scenarios |
+| [tests_jsons](tests_jsons/) | JSON test data for individual processing stages, including addition and multiplication scenarios |
 
 ## Historical build and launch
 
@@ -45,7 +56,7 @@ The POM declares Spring Boot Starter Web 3.1.0, Elasticsearch Java and REST clie
 
 1. Open a command prompt in the Elasticsearch installation directory. Run `bin/ElasticSearch` as recorded in the original notes and wait for initialization.
 2. Open `Jaycee_01` in Eclipse. For a fresh import, select **Existing Maven Projects**, choose the directory containing `pom.xml`, and let m2e resolve dependencies and Eclipse build the project.
-3. Use the project root as the working directory. Ensure a writable `logs/` directory exists, creating it if absent. Jaycee reads mappings, queries and sections of Java source files directly from disk.
+3. Use the project root as the working directory. Create a writable `logs/` directory if needed. Git excludes it from the archive. Jaycee reads JSON mappings, query templates and embedded Painless scripts directly from disk.
 4. Open [WebApp.java](src/main/java/webapp/WebApp.java) and run `webapp.WebApp` as a Java application. The original notes spell the filename `Webapp.java`. The POM does not configure Spring Boot executable JAR packaging.
 5. Open [http://localhost:8080/](http://localhost:8080/) and enter text.
 
@@ -55,4 +66,4 @@ If port 8080 is occupied on Windows, run `netstat -ano | findstr :8080` and iden
 
 **Cédric Jaubert** · [All rights reserved](LICENSE). The original Jaycee code is available for viewing and portfolio purposes only. This is not an open-source release.
 
-Third-party materials remain subject to their own terms. [DiffMatchPatch.java](src/main/java/comparison/DiffMatchPatch.java) credits Neil Fraser and carries a 2018 copyright notice from the diff-match-patch Authors under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). The Jaycee license does not override those terms or grant rights to third-party dependencies or artwork.
+Third-party materials remain subject to their own terms. Jaycee uses the bundled Diff Match Patch implementation to compare text. [DiffMatchPatch.java](src/main/java/comparison/DiffMatchPatch.java) credits Neil Fraser and carries a 2018 copyright notice from the diff-match-patch Authors under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). The Jaycee license does not override those terms or grant rights to third-party dependencies or artwork.
